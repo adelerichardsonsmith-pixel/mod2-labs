@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Layout – Exercise</title>
+
+    <!--  please recreate:
+        - Header styling
+        - Navigation bar layout
+        - Two-column layout using floats
+        - Responsive stacking using media queries  -->
+</head>
+<body>
+
+    <!-- 1️ HEADER SECTION -->
+    <!-- This is the top banner of the page -->
+    <header>
+        <h1>Responsive Layout – Exercise</h1>
+    </header>
+
+    <!-- 2️ NAVIGATION BAR: style this as horizontal links using inline-block -->
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- 3️ MAIN CONTENT AREA -->
+    <!-- Contains the article + sidebar -->
+    <!-- Please use floats or flexbox to create a two-column layout -->
+    <main>
+
+        <!-- LEFT COLUMN: MAIN ARTICLE -->
+        <!-- This should take roughly 70% width in desktop layout -->
+        <article>
+            <h2>Main Content Area</h2>
+            <p>
+                This section originally used <strong>float: left</strong> to create a 2-column
+                The sidebar was floated right.
+            </p>
+            <p>When the window is below 700px, both columns should stack vertically.</p>
+        </article>
+
+        <!-- RIGHT COLUMN: SIDEBAR -->
+        <!-- This should take roughly 25% width in desktop layout -->
+        <aside>
+            <h3>Sidebar</h3>
+            <p>
+                This sidebar was originally floated to the right.
+                On smaller screens, it should move below the article.
+            </p>
+        </aside>
+    </main>
+
+    <!-- 4️ FOOTER: The footer should always appear below both floated columns -->
+    <footer>
+        <p>Footer Section — appears after all content.</p>
+    </footer>
+</body>
+</html>
+

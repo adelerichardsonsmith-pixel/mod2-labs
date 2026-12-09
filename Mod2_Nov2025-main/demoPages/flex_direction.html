@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <style>
+        div div {
+            border: 1px solid brown;
+            background-color: lightcyan;
+            padding: 0.5em;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            background-color: darkblue;
+            margin-bottom: 1rem;
+        }
+
+        .flexColumns {
+            flex-direction: column;
+        }
+
+        /*.flexRowsFlexStart {
+            justify-content: flex-start;
+        }*/
+
+        .flexCentre {
+            justify-content: center;
+        }
+
+        .flexSpacedBetween {
+            justify-content: space-between;
+        }
+
+        .flexSpacedAround {
+            justify-content: space-around;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>Flex Rows</div>
+        <div><b>display: flex;</b></div>
+        <div>Flex Rows</div>
+    </div>
+    <div class="container flexColumns">
+        <div>Flex Columns</div>
+        <div><b>flex-direction: column;</b></div>
+        <div>Flex Columns</div>
+    </div>
+    <div class="container flexCentre">
+        <div>Flex Rows Centre</div>
+        <div><b>justify-content: center;</b></div>
+        <div>Flex Rows Centre</div>
+    </div>
+    <div class="container flexSpacedBetween">
+        <div>Flex Rows Spaced Between</div>
+        <div><b>justify-content: space-between;</b></div>
+        <div>Flex Rows Spaced Between</div>
+    </div>
+    <div class="container flexSpacedAround">
+        <div>Flex Rows Spaced Around</div>
+        <div><b>justify-content: space-around;</b></div>
+        <div>Flex Rows Spaced Around</div>
+    </div>
+</body>
+</html>

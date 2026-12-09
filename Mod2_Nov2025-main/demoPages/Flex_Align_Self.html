@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flex Item Demo</title>
+    <style>
+        .container {
+            display: flex;
+            align-items: flex-start; /* default cross‑axis alignment */
+            gap: 30px;
+
+            background: darkblue;
+            padding: 20px;
+            height: 100px;
+        }
+
+        .item {
+            background: lightyellow;
+            padding: 20px;
+        }
+
+        .other {
+            flex:1;
+            align-self: center;
+            order:-1;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Flexbox Demo</h2>
+    <div class="container">
+        <div class="item">Item A (order 1)</div>
+        <div class="item">Item C (order 1)</div>
+        <div class="item other">Item B (flex:1, align-self:center, order:-1)</div>
+    </div>
+
+    <p>
+        <ul>
+            <li>
+                <b>flex: 1</b> - Used for equal-width cards, responsive columns, toolbars.
+            </li>
+            <li>
+                <b>align-self</b> center - Used when one item needs different vertical alignment.
+            </li>
+            <li>
+                <b>order: 2</b> - Used to reorder items for responsive layouts (e.g., mobile vs desktop).
+            </li>
+        </ul>
+    </p>
+</body>
+
+</html>

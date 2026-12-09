@@ -1,0 +1,49 @@
+{
+  "photographs": [
+    {
+      "id": 1,
+      "name": "BARBICAN 1",
+      "description": "Wireless Mouse - Stylish and modern look.",
+      "price": 100.11,
+      "in_stock": true,
+      "stock_quantity": 40,
+      "image": "/barbican1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "BARBICAN 2",
+      "description": "T-Shirt - Ergonomic design for comfort.",
+      "price": 141.84,
+      "in_stock": true,
+      "stock_quantity": 83,
+      "image": "/barbican2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "BARBICAN RED DEVELOPMENT",
+      "description": "Bluetooth Tracker - High quality and durable.",
+      "price": 194.37,
+      "in_stock": true,
+      "stock_quantity": 66,
+      "image": "/barbicanreddev.jpg"
+    },
+    {
+      "id": 4,
+      "name": "BAUHAUS 1",
+      "description": "Smart Speaker - High quality and durable.",
+      "price": 28.72,
+      "in_stock": true,
+      "stock_quantity": 67,
+      "image": "/bauhaus1.jpg"
+    },
+    {
+      "id": 5,
+      "name": "BAUHAUS WASSILY",
+      "description": "T-Shirt - High quality and durable.",
+      "price": 163.7,
+      "in_stock": true,
+      "stock_quantity": 32,
+      "image": "/bauhauswassily.jpg"
+    }
+  ]
+}

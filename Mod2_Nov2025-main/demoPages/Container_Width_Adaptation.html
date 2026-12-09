@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <style>
+        .wrapper {
+            border: 2px dashed #ccc;
+            /* this element is a "container" whose inline size (usually width) can be used to trigger container queries.*/
+            container-type: inline-size;
+        }
+
+        /* When the wrapper (container) is at least 400px wide */
+        @container (min-width: 400px) {
+            .card {
+                background-color: lightgreen;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wrapper">
+        <p class="card">
+            Drag the right edge of the box to resize it.
+            When the container reaches 400px wide (not the page) , the background changes.
+        </p>
+    </div>
+</body>
+
+</html>
